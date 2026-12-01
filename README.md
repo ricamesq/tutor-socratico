@@ -7,18 +7,23 @@ Skill do Claude (app para computador, aba Code) que ensina um assunto por pergun
 No app do Claude para computador, abra a aba Code, comece uma sessão nova (em qualquer pasta; a do seu vault serve) e cole esta mensagem no chat:
 
     Instale a skill tutor-socratico na minha pasta de skills do usuário: ~/.claude/skills/tutor-socratico
-    (no Windows, C:\Users\<meu usuário>\.claude\skills\tutor-socratico). Baixe, sem alterar nada, os arquivos
-    https://raw.githubusercontent.com/ricamesq/tutor-socratico/e22ffbc60365510a066b893f0d020ed40b888041/SKILL.md e
-    https://raw.githubusercontent.com/ricamesq/tutor-socratico/e22ffbc60365510a066b893f0d020ed40b888041/LICENSE.md.
-    Confira o SHA-256 de cada um: SKILL.md deve ser 83120df955a7b3276b1c8f6c491112034f0962ce318c37c6075e9a46e0dfbcc9
-    e LICENSE.md deve ser 92cd3e89e1331afd684eef3d4e98c3e53259f572cc57667b63da223f61ecbc84; se algum não bater, pare e me avise.
-    Se a pasta tutor-socratico já existir, pare e me pergunte antes de substituir.
-    Grave cada arquivo direto do endereço para a pasta final, byte a byte (por exemplo, curl -o ou
-    Invoke-WebRequest -OutFile), sem reescrever nem converter o conteúdo. Depois calcule o SHA-256 dos
-    arquivos já gravados na pasta final; se algum não bater, apague a pasta e me avise. Por fim, mostre a
-    lista dos arquivos salvos com o SHA-256 de cada um.
+    (no Windows, C:\Users\<meu usuário>\.claude\skills\tutor-socratico), seguindo estes passos, sem atalho:
+    1. Se a pasta tutor-socratico já existir, pare e me pergunte antes de qualquer coisa.
+    2. Baixe para uma pasta temporária, gravando direto do endereço, byte a byte (por exemplo, curl -o ou
+       Invoke-WebRequest -OutFile), sem reescrever nem converter o conteúdo, os arquivos
+       https://raw.githubusercontent.com/ricamesq/tutor-socratico/e22ffbc60365510a066b893f0d020ed40b888041/SKILL.md e
+       https://raw.githubusercontent.com/ricamesq/tutor-socratico/e22ffbc60365510a066b893f0d020ed40b888041/LICENSE.md.
+    3. Confira o SHA-256 dos arquivos baixados: SKILL.md deve ser
+       83120df955a7b3276b1c8f6c491112034f0962ce318c37c6075e9a46e0dfbcc9 e LICENSE.md deve ser
+       92cd3e89e1331afd684eef3d4e98c3e53259f572cc57667b63da223f61ecbc84. Se algum não bater, a instalação falhou:
+       não crie a pasta da skill, mostre os valores e me avise; não ofereça instalar de outro jeito nem com outro valor.
+    4. Na primeira permissão que o app negar, pare na hora: não repita o pedido, não tente outro comando nem
+       outro caminho, e não sugira mudar configuração, arquivo de permissões ou usar o terminal. Diga só que a
+       permissão foi negada e que devo falar com o professor.
+    5. Se os dois valores baterem, mova os dois arquivos para a pasta da skill, confira de novo o SHA-256 lá e
+       mostre a lista dos arquivos salvos com o SHA-256 de cada um.
 
-Quando o app pedir permissão para baixar ou gravar, confira se o endereço é o desta página e permita. Depois comece uma sessão nova: a skill vale em todas as sessões abertas depois da instalação, em qualquer pasta. Para usar, peça com suas palavras ("me ensina LGPD na saúde") ou digite /tutor-socratico seguido do assunto.
+Quando o app pedir permissão para baixar ou gravar, confira se o endereço é o desta página e permita. Se algo sair diferente do descrito aqui, pare e fale com o professor. Depois comece uma sessão nova: a skill vale em todas as sessões abertas depois da instalação, em qualquer pasta. Para usar, peça com suas palavras ("me ensina LGPD na saúde") ou digite /tutor-socratico seguido do assunto.
 
 Os endereços apontam para uma versão fixa (commit e22ffbc). Uma versão nova terá endereço e hashes novos, publicados aqui.
 
