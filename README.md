@@ -23,7 +23,7 @@ No app do Claude para computador, abra a aba Code, comece uma sessão nova (em q
     5. Se os dois valores baterem, mova os dois arquivos para a pasta da skill, confira de novo o SHA-256 lá e
        mostre a lista dos arquivos salvos com o SHA-256 de cada um.
 
-Quando o app pedir permissão para baixar ou gravar, confira se o endereço é o desta página e permita. Se algo sair diferente do descrito aqui, pare e fale com o professor. Depois comece uma sessão nova: a skill vale em todas as sessões abertas depois da instalação, em qualquer pasta. Para usar, peça com suas palavras ("me ensina LGPD na saúde") ou digite /tutor-socratico seguido do assunto.
+Quando o app pedir permissão para baixar, confira se o endereço começa com `https://raw.githubusercontent.com/ricamesq/tutor-socratico/e22ffbc60365510a066b893f0d020ed40b888041/` e termina em `SKILL.md` ou `LICENSE.md`; quando pedir para gravar, confira se o destino é uma pasta temporária ou a pasta `tutor-socratico` das suas skills. Se estiver certo, permita. Se algo sair diferente do descrito aqui, pare e fale com o professor. Depois comece uma sessão nova: a skill vale em todas as sessões abertas depois da instalação, em qualquer pasta. Para usar, peça com suas palavras ("me ensina LGPD na saúde") ou digite /tutor-socratico seguido do assunto.
 
 Os endereços apontam para uma versão fixa (commit e22ffbc). Uma versão nova terá endereço e hashes novos, publicados aqui.
 
